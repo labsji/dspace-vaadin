@@ -32,7 +32,7 @@ public class DirectServiceIntegrationPropertyTest {
 
     @Property(trials = 100)
     public void servicesAreDirectlyInjectedNotRestClients(
-            @InRange(min = 1, max = 3) int serviceType) {
+            @InRange(min = "1", max = "3") int serviceType) {
         
         Object service = getServiceByType(serviceType);
         assumeNotNull("Service should be available for testing", service);
@@ -52,7 +52,7 @@ public class DirectServiceIntegrationPropertyTest {
 
     @Property(trials = 100)
     public void servicesHaveDirectDSpaceAccess(
-            @InRange(min = 1, max = 3) int serviceType) {
+            @InRange(min = "1", max = "3") int serviceType) {
         
         Object service = getServiceByType(serviceType);
         assumeNotNull("Service should be available for testing", service);
@@ -68,7 +68,7 @@ public class DirectServiceIntegrationPropertyTest {
 
     @Property(trials = 50)
     public void serviceMethodsDoNotUseHttpCalls(
-            @InRange(min = 1, max = 3) int serviceType) throws Exception {
+            @InRange(min = "1", max = "3") int serviceType) throws Exception {
         
         Object service = getServiceByType(serviceType);
         assumeNotNull("Service should be available for testing", service);
