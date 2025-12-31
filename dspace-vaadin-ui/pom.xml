@@ -100,23 +100,6 @@
             </plugin>
 
             <!-- Vaadin Maven Plugin for frontend compilation -->
-<!--             <plugin>
-<!--                 <groupId>com.vaadin</groupId>
-<!--                 <artifactId>vaadin-maven-plugin</artifactId>
-<!--                 <executions>
-<!--                     <execution>
-<!--                         <goals>
-<!--                             <goal>prepare-frontend</goal>
-<!--                             <goal>build-frontend</goal>
-<!--                         </goals>
-<!--                     </execution>
-<!--                 </executions>
-<!--                 <configuration>
-<!--                     <skip>true</skip>
-<!--                     <productionMode>false</productionMode>
-<!--                 </configuration>
-<!--             </plugin>
-        -->
 
             <!-- Maven Compiler Plugin -->
             <plugin>
