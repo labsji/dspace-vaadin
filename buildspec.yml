@@ -10,8 +10,8 @@ phases:
   build:
     commands:
       - mvn clean compile
-      - mvn test
-      - mvn package
+      - mvn test -Dvaadin.productionMode=false -Dvaadin.frontend.hotdeploy=false
+      - mvn package -DskipTests
   post_build:
     commands:
       - echo Build completed on `date`
