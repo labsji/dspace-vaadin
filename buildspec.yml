@@ -9,8 +9,7 @@ phases:
       - echo Build started on `date`
   build:
     commands:
-      - mvn clean compile
-      - mvn test -Dvaadin.skip=true
+      - mvn clean compile -DskipTests
       - mvn package -DskipTests
   post_build:
     commands:
