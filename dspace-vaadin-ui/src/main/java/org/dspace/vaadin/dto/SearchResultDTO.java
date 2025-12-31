@@ -44,6 +44,10 @@ public class SearchResultDTO {
     public long getTotalResults() { return totalResults; }
     public void setTotalResults(long totalResults) { this.totalResults = totalResults; }
     
+    // Alias for Spring Data compatibility
+    public Long getTotalElements() { return totalResults; }
+    public void setTotalElements(Long totalElements) { this.totalResults = totalElements != null ? totalElements : 0; }
+    
     public int getPage() { return page; }
     public void setPage(int page) { this.page = page; }
     

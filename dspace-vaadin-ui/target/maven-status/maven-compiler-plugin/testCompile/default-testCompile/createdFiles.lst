@@ -1,0 +1,3 @@
+org/dspace/vaadin/config/RouteCoexistencePropertyTest.class
+org/dspace/vaadin/dto/DataDisplayEquivalencePropertyTest.class
+org/dspace/vaadin/service/DirectServiceIntegrationPropertyTest.class
