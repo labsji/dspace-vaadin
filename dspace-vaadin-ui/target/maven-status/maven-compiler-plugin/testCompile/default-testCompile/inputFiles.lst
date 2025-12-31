@@ -1,3 +1,4 @@
 /home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/src/test/java/org/dspace/vaadin/service/DirectServiceIntegrationPropertyTest.java
 /home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/src/test/java/org/dspace/vaadin/converter/DSpaceToVaadinConverterTest.java
+/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/src/test/java/org/dspace/vaadin/config/RouteSeparationPropertyTest.java
 /home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/src/test/java/org/dspace/vaadin/config/RouteCoexistencePropertyTest.java
