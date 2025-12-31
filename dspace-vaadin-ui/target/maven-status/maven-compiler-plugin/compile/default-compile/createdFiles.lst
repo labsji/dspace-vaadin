@@ -10,6 +10,7 @@ org/dspace/vaadin/config/DSpaceIntegrationConfiguration$DevelopmentConfiguration
 org/dspace/vaadin/dto/ItemDTO.class
 org/dspace/vaadin/dto/UserDTO.class
 org/dspace/vaadin/dto/CommunityDTO.class
+org/dspace/vaadin/service/SearchService.class
 org/dspace/vaadin/dto/SearchResultDTO.class
 org/dspace/vaadin/service/impl/VaadinSubmissionServiceImpl.class
 org/dspace/vaadin/dto/FacetValueDTO.class
@@ -20,6 +21,7 @@ org/dspace/vaadin/service/VaadinSubmissionService.class
 org/dspace/vaadin/converter/DSpaceToVaadinConverter.class
 org/dspace/vaadin/dto/MetadataFieldDTO.class
 org/dspace/vaadin/service/VaadinContentService.class
+org/dspace/vaadin/service/CommunityService.class
 org/dspace/vaadin/config/VaadinRoutingConfiguration$VaadinRouteFilter.class
 org/dspace/vaadin/view/SearchView.class
 org/dspace/vaadin/dto/WorkspaceItemDTO.class

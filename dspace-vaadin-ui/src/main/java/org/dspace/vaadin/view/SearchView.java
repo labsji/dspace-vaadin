@@ -9,6 +9,8 @@ import com.vaadin.flow.component.textfield.TextField;
 import com.vaadin.flow.router.PageTitle;
 import com.vaadin.flow.router.Route;
 import org.dspace.vaadin.dto.SearchResultDTO;
+import org.dspace.vaadin.service.SearchService;
+import org.springframework.beans.factory.annotation.Autowired;
 
 @Route(value = "search", layout = MainLayout.class)
 @PageTitle("Search - DSpace Vaadin")
@@ -17,8 +19,11 @@ public class SearchView extends VerticalLayout {
     private final TextField searchField = new TextField();
     private final Button searchButton = new Button("Search");
     private final Grid<SearchResultDTO> resultsGrid = new Grid<>(SearchResultDTO.class);
+    private final SearchService searchService;
 
-    public SearchView() {
+    public SearchView(@Autowired SearchService searchService) {
+        this.searchService = searchService;
+        
         add(new H2("Search Repository"));
         
         searchField.setPlaceholder("Enter search terms...");
@@ -39,6 +44,11 @@ public class SearchView extends VerticalLayout {
     }
 
     private void performSearch() {
-        // TODO: Implement search functionality
+        String query = searchField.getValue();
+        if (!query.isEmpty()) {
+            // Direct service call - server-side execution
+            SearchResultDTO result = searchService.search(query);
+            resultsGrid.setItems(result);
+        }
     }
 }
