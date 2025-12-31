@@ -4,6 +4,8 @@ org/dspace/vaadin/config/VaadinRoutingConfiguration.class
 org/dspace/vaadin/dto/BitstreamDTO.class
 org/dspace/vaadin/service/impl/VaadinContentServiceImpl.class
 org/dspace/vaadin/DSpaceVaadinApplication.class
+org/dspace/vaadin/view/MainLayout.class
+org/dspace/vaadin/view/HomeView.class
 org/dspace/vaadin/config/DSpaceIntegrationConfiguration$DevelopmentConfiguration.class
 org/dspace/vaadin/dto/ItemDTO.class
 org/dspace/vaadin/dto/UserDTO.class
@@ -19,7 +21,9 @@ org/dspace/vaadin/converter/DSpaceToVaadinConverter.class
 org/dspace/vaadin/dto/MetadataFieldDTO.class
 org/dspace/vaadin/service/VaadinContentService.class
 org/dspace/vaadin/config/VaadinRoutingConfiguration$VaadinRouteFilter.class
+org/dspace/vaadin/view/SearchView.class
 org/dspace/vaadin/dto/WorkspaceItemDTO.class
 org/dspace/vaadin/dto/CollectionDTO.class
 org/dspace/vaadin/service/impl/VaadinAuthenticationServiceImpl.class
+org/dspace/vaadin/view/CommunityBrowseView.class
 org/dspace/vaadin/service/VaadinAuthenticationService.class
