@@ -1,0 +1,17 @@
+{
+  "productionMode": false,
+  "eagerServerLoad": false,
+  "npmFolder": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui",
+  "node.version": "v20.10.0",
+  "node.download.root": "https://nodejs.org/dist/",
+  "frontendFolder": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/frontend",
+  "connect.javaSourceFolder": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/src/main/java",
+  "javaResourceFolder": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/src/main/resources",
+  "connect.applicationProperties": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/src/main/resources/application.properties",
+  "connect.openApiFile": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/target/generated-resources/openapi.json",
+  "project.frontend.generated": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/frontend/generated",
+  "pnpm.enable": false,
+  "bun.enable": false,
+  "require.home.node": false,
+  "build.folder": "target"
+}
