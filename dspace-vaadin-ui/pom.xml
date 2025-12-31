@@ -112,6 +112,7 @@
                     </execution>
                 </executions>
                 <configuration>
+                    <skip>true</skip>
                     <productionMode>false</productionMode>
                 </configuration>
             </plugin>
