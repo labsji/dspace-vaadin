@@ -1,0 +1,17 @@
+{
+  "frontendFolder": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/frontend",
+  "themeFolder": "themes",
+  "themeResourceFolder": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/frontend/generated/jar-resources",
+  "staticOutput": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/target/classes/META-INF/VAADIN/webapp/VAADIN/static",
+  "generatedFolder": "generated",
+  "statsOutput": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/target/classes/META-INF/VAADIN/config",
+  "frontendBundleOutput": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/target/classes/META-INF/VAADIN/webapp",
+  "devBundleOutput": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/target/dev-bundle/webapp",
+  "devBundleStatsOutput": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/target/dev-bundle/config",
+  "jarResourcesFolder": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/frontend/generated/jar-resources",
+  "themeName": "dspace-vaadin",
+  "clientServiceWorkerSource": "/home/cloudshell-user/dspace-vaadin/dspace-vaadin-ui/target/sw.ts",
+  "pwaEnabled": false,
+  "offlineEnabled": false,
+  "offlinePath": "'offline.html'"
+}

@@ -3,7 +3,6 @@ package org.dspace.vaadin.converter;
 import org.dspace.vaadin.dto.*;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.BeforeEach;
-import org.springframework.boot.test.context.SpringBootTest;
 
 import java.time.LocalDateTime;
 import java.util.*;
@@ -14,7 +13,6 @@ import static org.junit.jupiter.api.Assertions.*;
  * Unit tests for DSpaceToVaadinConverter
  * Validates conversion logic and edge case handling
  */
-@SpringBootTest
 public class DSpaceToVaadinConverterTest {
 
     private DSpaceToVaadinConverter converter;

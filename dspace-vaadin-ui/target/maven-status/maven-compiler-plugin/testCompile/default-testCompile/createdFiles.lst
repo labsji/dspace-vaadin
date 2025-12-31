@@ -1,0 +1,4 @@
+org/dspace/vaadin/converter/DSpaceToVaadinConverterTest.class
+org/dspace/vaadin/converter/DSpaceToVaadinConverterTest$MockDSpaceItem.class
+org/dspace/vaadin/config/RouteCoexistencePropertyTest.class
+org/dspace/vaadin/service/DirectServiceIntegrationPropertyTest.class
